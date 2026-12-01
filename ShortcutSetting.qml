@@ -4,6 +4,7 @@ import QtQuick
 import qs.Common
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 import "KeyCaptureUtils.js" as KeyUtils
 
 Column {
@@ -172,7 +173,7 @@ Column {
                 elide: Text.ElideRight
             }
 
-            DankActionButton {
+            DActionButton {
                 id: recordButton
                 anchors.right: parent.right
                 anchors.rightMargin: 3

@@ -1,6 +1,7 @@
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Column {
     id: root
@@ -75,7 +76,7 @@ Column {
         border.color: editor.activeFocus ? Theme.primary : Theme.outlineMedium
         clip: true
 
-        DankFlickable {
+        DFlickable {
             id: editorScroll
             anchors.fill: parent
             anchors.margins: Theme.spacingM

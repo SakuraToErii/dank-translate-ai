@@ -1,6 +1,7 @@
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Column {
     id: root
@@ -65,7 +66,7 @@ Column {
         wrapMode: Text.WordWrap
     }
 
-    DankTextField {
+    DTextField {
         id: secretField
         width: parent.width
         placeholderText: root.placeholder

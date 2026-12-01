@@ -4,6 +4,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -74,7 +75,7 @@ PluginComponent {
             width: implicitWidth
             height: implicitHeight
 
-            DankIcon {
+            DIcon {
                 id: barIcon
                 anchors.centerIn: parent
                 name: root.translating ? "progress_activity" : "translate"
@@ -92,7 +93,7 @@ PluginComponent {
             width: implicitWidth
             height: implicitHeight
 
-            DankIcon {
+            DIcon {
                 id: verticalIcon
                 anchors.centerIn: parent
                 name: root.translating ? "progress_activity" : "translate"
@@ -113,7 +114,7 @@ PluginComponent {
             showCloseButton: true
 
             headerActions: Component {
-                DankActionButton {
+                DActionButton {
                     visible: root.historyEntries.length > 0
                     iconName: "delete_sweep"
                     iconColor: Theme.surfaceText
@@ -139,7 +140,7 @@ PluginComponent {
                     lineHeight: 1.4
                 }
 
-                DankListView {
+                DListView {
                     id: historyList
                     anchors.fill: parent
                     anchors.leftMargin: Theme.spacingS
@@ -202,7 +203,7 @@ PluginComponent {
                                     spacing: 2
                                     z: 2
 
-                                    DankActionButton {
+                                    DActionButton {
                                         buttonSize: 30
                                         iconSize: Theme.iconSizeSmall
                                         iconName: "content_copy"
@@ -210,7 +211,7 @@ PluginComponent {
                                         onClicked: root.copyText(entryCard.modelData.original, root.t("Source copied", "原文已复制"))
                                     }
 
-                                    DankActionButton {
+                                    DActionButton {
                                         buttonSize: 30
                                         iconSize: Theme.iconSizeSmall
                                         iconName: "delete"
