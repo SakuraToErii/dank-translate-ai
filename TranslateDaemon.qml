@@ -6,6 +6,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -1066,7 +1067,7 @@ PluginComponent {
                     width: parent.width
                     height: 30
 
-                    DankIcon {
+                    DIcon {
                         id: headerIcon
                         anchors.left: parent.left
                         anchors.verticalCenter: parent.verticalCenter
@@ -1106,7 +1107,7 @@ PluginComponent {
                         elide: Text.ElideRight
                     }
 
-                    DankIcon {
+                    DIcon {
                         id: progressIcon
                         anchors.right: parent.right
                         anchors.verticalCenter: parent.verticalCenter
@@ -1134,7 +1135,7 @@ PluginComponent {
                         ? Theme.withAlpha(Theme.error, 0.10)
                         : Theme.surfaceContainerHigh
 
-                    DankFlickable {
+                    DFlickable {
                         id: translationScroll
                         anchors.fill: parent
                         anchors.margins: Theme.spacingS
@@ -1184,7 +1185,7 @@ PluginComponent {
                         anchors.verticalCenter: parent.verticalCenter
                         spacing: Theme.spacingXS
 
-                        DankActionButton {
+                        DActionButton {
                             id: stopButton
                             visible: root.currentStatus === "running"
                             buttonSize: 30
@@ -1194,7 +1195,7 @@ PluginComponent {
                             onClicked: root.cancelActive(true)
                         }
 
-                        DankActionButton {
+                        DActionButton {
                             id: closeButton
                             buttonSize: 30
                             iconName: "close"
@@ -1203,7 +1204,7 @@ PluginComponent {
                             onClicked: root.closePopup()
                         }
 
-                        DankActionButton {
+                        DActionButton {
                             id: copyButton
                             buttonSize: 30
                             iconName: "content_copy"
